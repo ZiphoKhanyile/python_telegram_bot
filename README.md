@@ -16,6 +16,7 @@ Predictions are automatically:
 Stored in a cloud database
 Sent to Telegram
 Displayed on a modern website
+
 🚀 Main Goal
 
 The goal of this project is to help users make smarter betting decisions using data instead of random guessing.
@@ -28,6 +29,7 @@ Build a modern betting insights system
 Connect users through Telegram and the website
 
 ⚙️ Features
+
 Daily football predictions
 Confidence scoring
 Telegram bot integration
@@ -41,15 +43,15 @@ Backend
 Python
 REST APIs
 
--Frontend
+-Frontend -->
 HTML
 CSS
 JavaScript
 
--Database
+-Database -->
 Supabase
 PostgreSQL
 
--APIs
+-APIs -->
 API-Football
 Telegram Bot API
